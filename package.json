@@ -1,0 +1,38 @@
+{
+  "name": "stratos-mcp-init",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI to configure loopback-only Stratos Local AI MCP configs for Cursor, Claude Code, VS Code, Claude Desktop, and Windsurf on macOS.",
+  "type": "module",
+  "bin": {
+    "stratos-mcp-init": "./bin/stratos-mcp-init.mjs"
+  },
+  "files": [
+    "bin/",
+    "server.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "laravel",
+    "wordpress",
+    "php",
+    "cursor",
+    "claude-code",
+    "windsurf",
+    "vscode",
+    "macos",
+    "stratos"
+  ],
+  "author": "Khorshed Alam <support@stratosapp.dev>",
+  "license": "MIT",
+  "homepage": "https://stratosapp.dev/docs/local-ai-mcp/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/robelsust/stratos-mcp-init.git"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
