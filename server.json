@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "dev.stratosapp/stratos-local-mcp",
+  "description": "Local loopback-only MCP server inside Stratos for macOS. Gives Cursor, Claude Code, VS Code, Claude Desktop, and Windsurf safe, permission-gated access to local PHP 8.0-8.6 sites, SQLite/MySQL/PostgreSQL schemas, Laravel logs, dumps, MailCatcher, webhooks, and Artisan/Tinker.",
+  "repository": {
+    "url": "https://github.com/robelsust/stratos-mcp-init",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "stratos-mcp-init",
+      "version": "1.0.0",
+      "transport": {
+        "type": "streamable-http",
+        "url": "http://127.0.0.1:9921/mcp"
+      }
+    }
+  ]
+}
